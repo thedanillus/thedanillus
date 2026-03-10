@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**thedanillus/thedanillus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Danillus, you can call me Dani.
 
-Here are some ideas to get you started:
+I'm a Graphic Designer with over 5 years of experience.
+I use tools like Adobe Photoshop and Illustrator. I make posters and cover arts for music.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Starting my other career as a Software Engineer and a future Machine Learning Engineer.
+Right now I am learning how to code and make awesome stuff from Python!
+My go-to tool is Visual Studio Code.
+
+You can reach me via email or Discord.
+My username on Discord - danillus.
+
+Thank you for reading this, and I hope we'll make great things. :)
